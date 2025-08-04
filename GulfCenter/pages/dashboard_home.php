@@ -1,0 +1,1 @@
+<?php // Optional dynamic dashboard sections ?>

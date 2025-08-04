@@ -1,0 +1,138 @@
+/* css/login.css */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1b3b86; /* Blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.login-container h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.login-container p {
+    margin: 5px 0 20px;
+    font-size: 14px;
+    color: #444;
+}
+
+/* Uniform and modern input styling for login & sign up */
+.login-container input[type="text"],
+.login-container input[type="email"],
+.login-container input[type="password"],
+.login-container input[type="date"],
+.login-container input[type="tel"],
+.login-container select {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.login-container input:focus,
+.login-container select:focus {
+    outline: none;
+    border-color: #1b3b86;
+    box-shadow: 0 0 4px rgba(27, 59, 134, 0.4);
+}
+
+.login-container label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+    font-size: 13px;
+    color: #333;
+}
+
+.login-container .form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1b3b86;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-container button:hover {
+    background-color: #16316c;
+}
+
+.login-container .error {
+    background: #ffd1d1;
+    padding: 10px;
+    border: 1px solid #f00;
+    color: #900;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.branding {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    color: white;
+    font-weight: bold;
+    font-size: 20px; /* increased from 10px */
+    display: flex;
+    align-items: center;
+}
+
+.branding img {
+    width: auto;
+    height: auto;
+    max-height: 70px; /* increased from 60px */
+    margin-right: 5px; /* slightly more spacing */
+}
+
+
+.top-right-link {
+    position: absolute;
+    top: 30px;
+    right: 40px;
+    font-size: 14px;
+}
+
+.top-right-link a {
+    color: #fff;
+    background: #183475;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.top-right-link a:hover {
+    background-color: #16316c;
+}

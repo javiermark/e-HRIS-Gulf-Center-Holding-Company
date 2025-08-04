@@ -1,0 +1,1 @@
+<?php // Shared <head> and <body> open tag ?>

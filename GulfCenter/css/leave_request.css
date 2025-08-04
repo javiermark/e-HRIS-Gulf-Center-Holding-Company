@@ -1,0 +1,41 @@
+.main-content {
+    padding: 20px;
+}
+.btn {
+    margin-bottom: 15px;
+}
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.table th, .table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+.modal {
+    display: none;
+    position: fixed;
+    top: 10%;
+    left: 25%;
+    width: 50%;
+    background: #fff;
+    border: 1px solid #aaa;
+    padding: 20px;
+    z-index: 1000;
+}
+.modal-content {
+    position: relative;
+}
+.modal .close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+.alert.success {
+    background-color: #e0ffe0;
+    padding: 10px;
+    margin-bottom: 15px;
+    color: #2c662d;
+}
